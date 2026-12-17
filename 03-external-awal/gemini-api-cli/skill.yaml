@@ -1,0 +1,5 @@
+name: "gemini_api_cli"
+title: "Gemini API CLI"
+description: "Call Gemini models, generate media, analyze files and run managed agents through the gemini-api CLI."
+category: "Work and knowledge"
+include_in_prompt: true

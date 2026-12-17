@@ -1,0 +1,7 @@
+[2026-11-11 16:48:20.092 WIB T-73.908s] FIRE pengu_rehearsal to=0x75c6Db7072276CDe16f703D1aA70B8dbc1a187AC value=0 BNB (0 wei) cap=0.0 BNB sig=mintFree(uint256,uint256,uint256,uint256,address) args=["$agentId",{"getter":"MINT_START()"},0,"$now+1800","0x0000000000000000000000000000000000000000"] [DYNAMIC] [DRY]
+[2026-11-11 16:48:20.116 WIB T-73.884s] clock offset +0ms (none)
+[2026-11-11 16:48:20.117 WIB T-73.883s] start 1794390574 = 2026-11-11 16:49:34 WIB (in 73.9s)
+[2026-11-11 16:48:24.224 WIB T-69.776s] baw status CONNECTED | from 0x0e1f811521Ab7fF23Ca3b29FA496bAE8d7168539 | rpc bsc-dataseed.bnbchain.org:77ms rpc-bsc.48.club:78ms 0.48.club:81ms bsc-dataseed1.ninicoin.io:91ms bsc.rpc.blxrbdn.com:97ms bsc.blockrazor.xyz:100ms
+[2026-11-11 16:48:24.225 WIB T-69.775s] devMode on until 2026-11-18T16:41:28+07:00; devMode quota used today 0 / 1000 USD; session until 2026-11-13T00:11:36+07:00
+[2026-11-11 16:48:27.535 WIB T-66.465s] balance 0.00003984208777984 BNB | agentId halland.ai 2662838358404657825928172532657085828610470097013825019083067951689182463451
+[2026-11-11 16:48:27.536 WIB T-66.464s] STOP balance too low for value + gas
